@@ -1,4 +1,4 @@
-// target Section 
+// <------ target Section ----->
 const passwordInput = document.querySelector("#password-input");
 const strengthBar = document.querySelector("#strength-bar");
 const ruleLength = document.querySelector("#rule-length");
